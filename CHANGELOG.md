@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.3 (January 1, 2027)
+
+- Forfig page: the right stick turns the pages of a long list, as in Forvender, and ten settings fit on one page.
+
 ## 0.8.2 (January 1, 2027)
 
 The first version on GitHub.

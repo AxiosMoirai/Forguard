@@ -2,7 +2,7 @@
 ## Title: Forguard
 ## Notes: Helps keep other addons from sticking the controls while the gamepad UI is on, and names the addon the game blames.
 ## Author: Axios Moirai
-## Version: 0.8.2
+## Version: 0.8.3
 ## SavedVariables: AxiosMoiraiSharedDB, ForguardDB
 ## OptionalDeps: CraftProfit, CraftShuffle, ForeverProfiteer, Polestar, Disenchantry, ControllerForever
 ## IconTexture: Interface\Icons\INV_Shield_06
